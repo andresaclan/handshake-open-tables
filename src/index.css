@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-canvas: #F7F8F5;
+  --color-surface: #FFFFFF;
+  --color-ink: #202321;
+  --color-ink-muted: #626862;
+  --color-lime-hs: #D3FB52;
+  --color-lime-hs-hover: #C6F042;
+  --color-lime-soft: #F3FBD9;
+  --color-border-hs: #E2E5DF;
+  --color-positive: #19754D;
+  --color-positive-soft: #EAF5EF;
+  --color-negative: #B94A38;
+  --color-negative-soft: #FCEEEB;
+}
+
+:root {
+  font-family: var(--font-sans);
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+/* Custom accessible range slider styled for Handshake Proof */
+input[type="range"].proof-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 9999px;
+  background: transparent;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].proof-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #202321;
+  border: 3px solid #D3FB52;
+  box-shadow: 0 2px 6px rgba(32, 35, 33, 0.22);
+  cursor: grab;
+  transition: transform 0.12s ease;
+}
+
+input[type="range"].proof-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+}
+
+input[type="range"].proof-slider::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.12);
+}
+
+input[type="range"].proof-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #202321;
+  border: 3px solid #D3FB52;
+  box-shadow: 0 2px 6px rgba(32, 35, 33, 0.22);
+  cursor: grab;
+}
+
+input[type="range"].proof-slider:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px rgba(211, 251, 82, 0.7), 0 2px 6px rgba(32, 35, 33, 0.22);
+}
